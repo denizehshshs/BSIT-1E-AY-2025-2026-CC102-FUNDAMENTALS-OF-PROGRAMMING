@@ -1,0 +1,11 @@
+name = "clark"
+age = "19"
+height = 4.11
+is_student = True
+
+print(f"name: {name}")
+print(f"age: {age}")
+print(f"height: {height}")
+print(f"student? {is_student}")
+
+print("-" * 20) # simple divider line

@@ -9,3 +9,24 @@ print(f"height: {height}")
 print(f"student? {is_student}")
 
 print("-" * 20) # simple divider line
+
+
+class profile:
+    name = "clark"
+    age = "19"
+    color = "blue"
+    address = "Magsaysay guagua pampanga"
+
+    print(f"My name is {name}, i am {age}, my favorite color is {color}, my address is {address}.")
+
+
+class Profile:
+    def introduce(self):
+    
+        name = input('What is your name? ')
+        age = input('How old are you? ')
+        height = input('What is your height? ')
+        color = input('What is your favorite color? ')
+        print('Hi! My name is ' + name + ', I am ' + age + ', My height is ' + height + 'cm, My favorite color is ' + color + '.')
+p = Profile()
+p.introduce()
